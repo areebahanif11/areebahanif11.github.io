@@ -650,7 +650,7 @@ ul { list-style: none; }
 }
 
 .work-card {
-    background: var(--glass);
+    background: var(--white);
     border: 0.67px solid var(--glass-border);
     border-radius: var(--radius);
     overflow: hidden;
@@ -1393,5 +1393,4 @@ ul { list-style: none; }
 .work-points strong { color: var(--text-dark); }
 .work-tags { flex-wrap: wrap; }
 @media (max-width: 768px) { .work-grid { grid-template-columns: 1fr; } }
-.work-card { background: var(--white); }
 .work-thumb-image { object-position: top center; }
