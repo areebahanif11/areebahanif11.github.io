@@ -194,127 +194,54 @@
 
             <div class="work-filters">
                 <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="dashboard">Dashboards</button>
-                <button class="filter-btn" data-filter="analysis">Analysis</button>
-                <button class="filter-btn" data-filter="reporting">Reporting</button>
+                <button class="filter-btn" data-filter="excel">Excel</button>
+                <button class="filter-btn" data-filter="sheets">Google Sheets</button>
+                <button class="filter-btn" data-filter="powerbi">Power BI</button>
             </div>
 
             <div class="work-grid">
-                <!-- Project 1 -->
-                <div class="work-card reveal" data-category="dashboard">
+                <div class="work-card reveal" data-category="excel">
                     <div class="work-thumb">
-                        <img src="assets/images/1-ecommerce-sales-analysis.png" alt="E-Commerce Sales Analysis dashboard" class="work-thumb-image">
-                        <div class="work-tags">
-                            <span class="work-tag">Excel</span>
-                            <span class="work-tag">EDA</span>
-                            <span class="work-tag">Data visualization</span>
-                        </div>
+                        <img src="assets/images/work-ecommerce-store.png" alt="Outfit Store Excel dashboard" class="work-thumb-image">
+                        <div class="work-tags"><span class="work-tag">Excel</span><span class="work-tag">Data cleaning</span><span class="work-tag">Pivot tables</span></div>
                     </div>
                     <div class="work-body">
-                        <h3>E-Commerce Sales Analysis</h3>
-                        <p>Built a dashboard on a public outfit-store dataset to uncover their numbers: Trend in the last 13 weeks, Customer's favourite place to buy, Where they live, How happy they are.</p>
-                        <!-- <div class="work-result">
-                            <span class="result-badge">+23% Revenue</span>
-                            <span class="result-badge">-4hrs/week saved</span>
-                        </div> -->
+                        <h3>eCommerce Store Analysis: Channels, Customers &amp; Delivery</h3>
+                        <p>An interactive Excel dashboard answering the questions a store owner asks about orders and customers, built on a public fashion-retail dataset: 2,400 orders, 12K units and $649K in sales over one quarter.</p>
+                        <ul class="work-points"><li><strong>Channels:</strong> the app brings the most orders (about 35%), then the website (24%) and Target.com (18%). Instagram and the partner app are about 11% each.</li><li><strong>Customers and products:</strong> women buy 52% of units and men 39%. The average order is about $270 with 5 items.</li><li><strong>Delivery and satisfaction:</strong> about two thirds of orders ship within 2 days, and about 73% get 4 or 5 stars.</li></ul>
                     </div>
                 </div>
-
-                <!-- Project 2 -->
-                <div class="work-card reveal" data-category="analysis">
+                <div class="work-card reveal" data-category="sheets">
                     <div class="work-thumb">
-                        <img src="assets/images/2-customer-segmentation.png" alt="Customer Segmentation and Purchasing Behavior Analysis dashboard" class="work-thumb-image">
-                        <div class="work-tags">
-                            <span class="work-tag">Python</span>
-                            <span class="work-tag">Business Strategy</span>
-                        </div>
+                        <img src="assets/images/work-profit-leak.png" alt="Superstore profit recovery dashboard in Google Sheets" class="work-thumb-image">
+                        <div class="work-tags"><span class="work-tag">Google Sheets</span><span class="work-tag">Pivot tables</span><span class="work-tag">E-commerce</span></div>
                     </div>
                     <div class="work-body">
-                        <h3>Customer Segmentation and Purchasing Behavior Analysis</h3>
-                        <p>Analyzed Customers data to find: Who generates the most revenue? Is it because they have more customers or they buy premium products? How valuable is the average customer and What's their purchasing behavior?</p>
-                        <!-- <div class="work-result">
-                            <span class="result-badge">+35% Email Revenue</span>
-                            <span class="result-badge">3x ROAS</span>
-                        </div> -->
-                    </div>    
-                </div>
-
-                <!-- Project 3 -->
-                <div class="work-card reveal" data-category="reporting">
-                    <div class="work-thumb">
-                        <img src="assets/images/3-loss-making-product-categories.png" alt="Loss-Making Product Categories analysis" class="work-thumb-image">
-                        <div class="work-tags">
-                            <span class="work-tag">Google Sheet</span>
-                            <span class="work-tag">Pivot tables</span>
-                        </div>
-                    </div>
-                    <div class="work-body">
-                        <h3>Identifying and Reducing Loss-Making Product Categories</h3>
-                        <p>Performed a profit leak analysis on a public retail dataset to identify unprofitable products, optimize product performance and found two sub-categories account for ~80% of net losses; aggressive discounts (>20%) are the main cause.
-</p>
-                        <!-- <div class="work-result">
-                            <span class="result-badge">$18K/mo Saved</span>
-                            <span class="result-badge">2.8x ROAS</span>
-                        </div> -->
+                        <h3>Profit Leak Analysis: Loss-Making Categories &amp; Discounts</h3>
+                        <p>Problem: total sales are high, but some products show a negative profit. Which sub-categories lose money, and why? I ran a profit leak analysis on public Superstore retail data.</p>
+                        <ul class="work-points"><li><strong>Finding:</strong> about $156K is lost to category-level profit leaks despite record sales volume.</li><li>Two sub-categories, Tables and Binders, account for about 80% of net losses.</li><li><strong>Cause:</strong> aggressive discounts (above 20%) are the main driver.</li></ul>
                     </div>
                 </div>
-
-                <!-- Project 4 -->
-                <div class="work-card reveal" data-category="dashboard analysis">
+                <div class="work-card reveal" data-category="powerbi">
                     <div class="work-thumb">
-                        <img src="assets/images/4-marketing-campaign-performance.png" alt="Marketing Campaign Performance analysis" class="work-thumb-image">
-                        <div class="work-tags">
-                            <span class="work-tag">SQL</span>
-                            <span class="work-tag">Python</span>
-                        </div>
+                        <img src="assets/images/work-financial-performance.jpeg" alt="Actual vs budget financial performance dashboard" class="work-thumb-image">
+                        <div class="work-tags"><span class="work-tag">Power BI</span><span class="work-tag">Data modeling</span><span class="work-tag">DAX</span></div>
                     </div>
                     <div class="work-body">
-                        <h3>Marketing Campaign Performance Analysis</h3>
-                        <p>Conducted a comprehensive analysis of marketing campaign performance across multiple channels, identifying Which message tone might connect better with first-time customers?
-Which channels are most likely to reach new audiences?</p>
-                        <!-- <div class="work-result">
-                            <span class="result-badge">-30% Overstock</span>
-                            <span class="result-badge">-60% Stockouts</span>
-                        </div> -->
+                        <h3>Financial Performance Analysis: Actual vs Budget</h3>
+                        <p>A Business Intelligence dashboard to check whether actual financial performance matches the planned budget, across products, markets and segments.</p>
+                        <ul class="work-points"><li><strong>Insight:</strong> actual revenue outperformed budget targets, with a small number of products and regions contributing most of the profit.</li><li><strong>Recommendations:</strong> focus on high-margin products, optimize pricing, and improve budget forecasting accuracy.</li></ul>
                     </div>
                 </div>
-
-                <!-- Project 5 -->
-                <div class="work-card reveal" data-category="analysis reporting">
+                <div class="work-card reveal" data-category="powerbi">
                     <div class="work-thumb">
-                        <img src="assets/images/5-ab-testing-checkout.png" alt="A/B Testing for Checkout Optimization analysis" class="work-thumb-image">
-                        <div class="work-tags">
-                            <span class="work-tag">Python</span>
-                            <span class="work-tag">Statistics</span>
-                        </div>
+                        <img src="assets/images/work-adventureworks.png" alt="Adventure Works sales and customer dashboards in Power BI" class="work-thumb-image">
+                        <div class="work-tags"><span class="work-tag">Power BI</span><span class="work-tag">Dashboards</span></div>
                     </div>
                     <div class="work-body">
-                        <h3>A/B Testing for Checkout Optimization</h3>
-                        <p>Analyzed A/B test results on a checkout flow to find where conversions drop.</p>
-                        <!-- <div class="work-result">
-                            <span class="result-badge">+18% Conversion</span>
-                            <span class="result-badge">+$45K/mo</span>
-                        </div> -->
-                    </div>
-                </div>
-
-                <!-- Project 6 -->
-                <div class="work-card reveal" data-category="dashboard">
-                    <div class="work-thumb">
-                        <img src="assets/images/6-actual-vs-budget.png" alt="Actual vs Budget Financial Performance Analysis dashboard" class="work-thumb-image">
-                        <div class="work-tags">
-                            <span class="work-tag">Power BI</span>
-                            <span class="work-tag">Data Modeling</span>
-                            <span class="work-tag">DAX</span>
-                        </div>
-                    </div>
-                    <div class="work-body">
-                        <h3>Actual vs Budget: Financial Performance Analysis </h3>
-                        <p>Evaluate financial performance analysis to check whether actual financial performance aligns with planned budget to support strategic planning.</p>
-                        <!-- <div class="work-result">
-                            <span class="result-badge">-25% Churn</span>
-                            <span class="result-badge">+$12K MRR Retained</span>
-                        </div> -->
+                        <h3>Adventure Works Sales &amp; Customer Dashboards</h3>
+                        <p>Two Power BI dashboards analyzing sales, products and customers on Microsoft's Adventure Works sample dataset.</p>
+                        <ul class="work-points"><li><strong>Sales Performance</strong> (29.36M in sales, 632K units): bikes such as the Mountain-200 and Road-150 drive revenue, while accessories like water bottles and tire tubes drive unit volume.</li><li><strong>Customer Insights</strong> (18K customers, 12.08M profit, about 41% of sales): the largest sales segments are professionals and bachelor's-degree holders, with an almost even gender split.</li></ul>
                     </div>
                 </div>
             </div>
